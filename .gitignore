@@ -1,0 +1,34 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Dataset
+data/yolo_dataset/
+
+# Model weights
+weights/*.pt
+*.pt
+*.onnx
+
+# Training outputs
+results/
+runs/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

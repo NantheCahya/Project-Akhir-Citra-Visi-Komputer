@@ -1,0 +1,11 @@
+# Salin menjadi data.yaml lalu sesuaikan path absolut dataset.
+path: D:/RoadDamageDetection_Streamlit/RoadDamageDetection_Streamlit/data/yolo_dataset
+train: images/train
+val: images/val
+test: images/test
+nc: 4
+names:
+  0: D00
+  1: D10
+  2: D20
+  3: D40
